@@ -2,6 +2,21 @@
 
 Código de las tareas 1-4 y del PIA de la materia (FIME, 6.º semestre).
 
+
+<!-- demo -->
+## Así se ve
+
+`python run_all.py` ejecuta las cuatro tareas y genera las figuras. Estas son algunas (las capturas se generaron al ejecutar el proyecto; en el repositorio solo está el código):
+
+| Tarea 1 · Mochila: métodos y complejidad | Tarea 2 · Rutas (TSP) |
+|---|---|
+| <img src="docs/media/t1_metodos.png" alt="Comparación de métodos para la mochila"> | <img src="docs/media/t2_tours.png" alt="Rutas encontradas"> |
+| **Tarea 3 · Convergencia (GRASP + 2-opt)** | **Tarea 4 · Comparación de metaheurísticas** |
+| <img src="docs/media/t3_convergencia.png" alt="Convergencia"> | <img src="docs/media/t4_boxplot.png" alt="Diagrama de cajas de Tabú, ACO y GRASP"> |
+
+Resultado típico en la consola: las tres metaheurísticas (GRASP, Búsqueda Tabú y Colonia de hormigas) alcanzan la mejor distancia conocida (527.4) y se distinguen por la dispersión y el tiempo.
+<!-- /demo -->
+
 ## Archivos
 - `core.py`: funciones y algoritmos de optimización usados en las tareas.
 - `run_all.py`: ejecuta las tareas 1-4 y genera resultados y figuras.
